@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="96" alt="copier-bin logo"></p>
+
 # copier-bin
 
 Single-file builds of [Copier](https://github.com/copier-org/copier), unmodified, one per machine type.
